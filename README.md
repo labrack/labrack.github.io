@@ -1,9 +1,34 @@
-# Tom Duff — Life & Work
+# tomduff.net — Life & Work
 
-A plain static website. No Jekyll, Astro, npm, JavaScript, or build step.
+The personal website of Tom Duff, inspired by traditional printed books.
 
-Edit index.html for content, assets/book.css for design, and assets/device.svg for the illustration. Open index.html directly in a browser or run python3 -m http.server 8000 from the repository root.
+**Website:** https://tomduff.net/
 
-Publish by merging to the GitHub Pages publishing branch (verify Settings → Pages). Keep CNAME and .nojekyll in the repository root. EB Garamond is loaded from Google Fonts with system-serif fallbacks. No analytics.
+## Structure
 
-Personal copy is a draft for review before publishing.
+| File | Purpose |
+| --- | --- |
+| `index.html` | All page content: preface, faith and service, professional endeavours, selected works, correspondence |
+| `assets/book.css` | Typography, colours, responsive layout and print styles |
+| `assets/device.svg` | Original network illustration and favicon |
+| `404.html` | Custom not-found page |
+| `CNAME` | GitHub Pages custom domain |
+| `.nojekyll` | Disables Jekyll processing |
+
+## Preview locally
+
+Open `index.html` in a browser, or from the repository root run:
+
+```sh
+python3 -m http.server 8000
+```
+
+Visit http://localhost:8000.
+
+## Maintenance and publication
+
+Edit the HTML directly to change text or add projects. For a new section, add a unique ID and a matching link in the table of contents. Edit the CSS for design changes.
+
+Commit changes to the configured GitHub Pages publishing branch. Check **Settings → Pages** for the publishing branch and root folder. Preserve `CNAME` and `.nojekyll`.
+
+No Jekyll, Astro, npm, JavaScript, database or build step is required. EB Garamond is loaded from Google Fonts with local serif fallbacks. No analytics are included.
