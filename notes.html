@@ -1,7 +1,0 @@
----
-layout: page
-title: Field Notes
-chapter: Chapter IV
-permalink: /notes/
----
-{% if site.posts.size > 0 %}<ul>{% for post in site.posts %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> — <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time></li>{% endfor %}</ul>{% else %}<p>In due course, this chapter will collect notes on networking, infrastructure, automation and the occasional curious problem.</p><p>No entries have been published yet.</p>{% endif %}
