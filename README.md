@@ -1,4 +1,4 @@
-# Tom Duff — A Personal Almanack
+# Tom Duff — Life & Work
 
 A plain static website. No Jekyll, Astro, npm, JavaScript, or build step.
 
